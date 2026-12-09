@@ -1,0 +1,14 @@
+*.py[cod]
+__pycache__/
+.env
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+data files/
+.dockerignore
+.DS_Store
